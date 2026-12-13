@@ -20,14 +20,12 @@ This repository serves as a central resource for security professionals looking 
 | SecOps MCP | https://github.com/securityfortech/secops-mcp | All-in-one security testing toolbox | Pentesting, bug bounty hunting, threat hunting through a single MCP interface |
 | CVE-Search MCP | https://github.com/roadwy/cve-search_mcp | MCP server for querying the CVE-Search API | Comprehensive access to CVE database, threat intelligence |
 | MCP-Recon | https://github.com/nickpending/mcp-recon | Conversational recon interface powered by httpx and asnmap | Security reconnaissance, attack surface discovery |
-| Example MCP | https://example.com/mcp | Code analysis, vulnerability detection | Finding code vulnerabilities, analyzing security patterns |
-| Security MCP | https://security-mcp.example.com | Threat modeling, exploit generation | Penetration testing assistance, vulnerability research |
 
 ## How to Contribute
 
 If you know of any additional MCP servers that are useful for security research:
 1. Fork this repository
-2. Add the server details to the list
+2. Add the server details to the list, including a working URL to its official repository or project website
 3. Submit a pull request with a brief description of the server's capabilities
 
 ## Ethical Guidelines
